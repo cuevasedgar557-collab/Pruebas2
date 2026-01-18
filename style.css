@@ -1,0 +1,75 @@
+.Centro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.Letras{
+    font-size: 45px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin-top: auto;
+    text-decoration:underline ;
+}
+.Icono{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.Icono img{
+    width: 40px;
+    transition: transfom 0.3s;
+}
+.Icono img:hover{
+    transform: scale(1.2);
+}
+details{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-direction: column;
+    margin: 25px 0 0 0;
+    }
+    summary{
+        font-size: 18px;
+        font-weight: bold;
+        color: #333;
+        outline: none;
+    }
+    details[open] {
+        background-color: #eaf6ff;
+        border-color: #3498db;
+    }
+    details p {
+        margin-top: 10px;
+        line-height: 1.5;
+        color: #444;
+    }
+    .pasar{
+        width: 100%;
+        overflow: hidden;
+
+    }
+    .pasar2{
+     display: flex;
+     width: max-content;
+     animation: scroll 10s linear infinite;
+    }
+    .pasar:hover .pasar2{
+        animation-play-state: paused;
+    }
+    .pasar2 img{
+        width: 200px;
+        margin: 0 20px;
+        object-fit: cover;
+
+    }
+    @keyframes scroll {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(-50%);
+        }
+    }
